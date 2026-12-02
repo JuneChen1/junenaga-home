@@ -240,6 +240,29 @@ a.row:hover .arrow {
   transform: translate(2px, -2px);
 }
 
+/* 專案列下方的附屬連結（如開發週記），對齊說明文字欄 */
+.has-extra .row {
+  padding-bottom: 8px;
+}
+
+.extra {
+  margin: 0;
+  padding: 0 0 28px calc(56px + var(--space-sm));
+  color: var(--color-fg-soft);
+  font-size: 13px;
+}
+
+.extra a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid currentColor;
+}
+
+.extra a:hover {
+  color: var(--color-accent);
+}
+
 /* 尚未上線的專案：整體淡化，不可點 */
 .row.soon {
   opacity: 0.55;
@@ -296,6 +319,14 @@ a.row:hover .arrow {
   .idx {
     grid-column: 1 / -1;
     line-height: 1.4;
+  }
+
+  .has-extra .row {
+    padding-bottom: 8px;
+  }
+
+  .extra {
+    padding: 0 0 24px;
   }
 
   .name {
