@@ -257,8 +257,18 @@ a.row:hover .arrow {
   font-size: 13px;
 }
 
-.foot a {
-  border-bottom: 1px solid currentColor;
+.foot-links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.foot-links a {
+  display: inline-flex;
+}
+
+.foot-links svg {
+  display: block;
 }
 
 .foot a:hover {
