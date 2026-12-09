@@ -317,8 +317,14 @@ a.row:hover .arrow {
   }
 
   .row {
-    grid-template-columns: 1fr auto;
+    grid-template-columns: 1fr;
+    gap: 12px;
     padding: 24px 0;
+  }
+
+  /* 狀態與箭頭移到內容下方，讓標題與說明有完整寬度 */
+  .meta {
+    padding-top: 0;
   }
 
   .idx {
