@@ -141,6 +141,10 @@ a {
   font-size: 13px;
 }
 
+.notes {
+  margin-top: var(--space-lg);
+}
+
 .list {
   margin: 0;
   padding: 0;
@@ -204,6 +208,18 @@ a {
 
 .status {
   color: var(--color-fg-soft);
+}
+
+/* 外部來源標示（如筆記所在的 HackMD） */
+.source {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-fg-soft);
+}
+
+.source svg {
+  display: block;
 }
 
 .status.live {
