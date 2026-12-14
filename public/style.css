@@ -120,6 +120,15 @@ a {
   margin: 0 0 var(--space-xs);
 }
 
+/* 404 頁的回首頁連結 */
+.back {
+  border-bottom: 1px solid currentColor;
+}
+
+.back:hover {
+  color: var(--color-accent);
+}
+
 /* 專案列表：沒有卡片，只有 hairline 與留白 */
 .section-head {
   display: flex;
