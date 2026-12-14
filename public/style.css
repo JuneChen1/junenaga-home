@@ -145,11 +145,6 @@ a {
   line-height: 1.3;
 }
 
-.count {
-  color: var(--color-fg-soft);
-  font-size: 13px;
-}
-
 /* 專案分頁：用 radio 切換，不需要 JavaScript */
 /* 標題右側：頁碼 */
 .pager {
