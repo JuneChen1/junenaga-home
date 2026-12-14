@@ -142,18 +142,7 @@ a {
 }
 
 /* 專案分頁：用 radio 切換，不需要 JavaScript */
-/* 標題右側：頁碼與計數，中間以細直線隔開 */
-.head-tools {
-  display: flex;
-  align-items: center;
-  gap: var(--space-sm);
-}
-
-.head-tools .count {
-  padding-left: var(--space-sm);
-  border-left: 1px solid var(--color-line-strong);
-}
-
+/* 標題右側：頁碼 */
 .pager {
   display: flex;
   gap: var(--space-xs);
