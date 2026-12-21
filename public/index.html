@@ -63,7 +63,7 @@
 
       <section class="projects" aria-labelledby="projects">
         <input
-          class="tab-input visually-hidden"
+          class="tab-input tab-first visually-hidden"
           type="radio"
           name="project-tab"
           id="tab-main"
@@ -71,7 +71,7 @@
           checked
         />
         <input
-          class="tab-input visually-hidden"
+          class="tab-input tab-second visually-hidden"
           type="radio"
           name="project-tab"
           id="tab-more"
@@ -81,8 +81,8 @@
         <div class="section-head">
           <h2 id="projects">專案</h2>
           <div class="pager">
-            <label for="tab-main"><span class="visually-hidden">第 </span>1<span class="visually-hidden"> 頁</span></label>
-            <label for="tab-more"><span class="visually-hidden">第 </span>2<span class="visually-hidden"> 頁</span></label>
+            <label class="label-first" for="tab-main"><span class="visually-hidden">第 </span>1<span class="visually-hidden"> 頁</span></label>
+            <label class="label-second" for="tab-more"><span class="visually-hidden">第 </span>2<span class="visually-hidden"> 頁</span></label>
           </div>
         </div>
 
@@ -186,11 +186,31 @@
       </section>
 
       <section class="notes" aria-labelledby="notes">
+        <input
+          class="tab-input tab-first visually-hidden"
+          type="radio"
+          name="note-tab"
+          id="note-tab-main"
+          autocomplete="off"
+          checked
+        />
+        <input
+          class="tab-input tab-second visually-hidden"
+          type="radio"
+          name="note-tab"
+          id="note-tab-more"
+          autocomplete="off"
+        />
+
         <div class="section-head">
           <h2 id="notes">筆記</h2>
+          <div class="pager">
+            <label class="label-first" for="note-tab-main"><span class="visually-hidden">第 </span>1<span class="visually-hidden"> 頁</span></label>
+            <label class="label-second" for="note-tab-more"><span class="visually-hidden">第 </span>2<span class="visually-hidden"> 頁</span></label>
+          </div>
         </div>
 
-        <ul class="list">
+        <ul class="list panel-main">
           <li>
             <a
               class="row"
@@ -255,6 +275,33 @@
                   >兩個名字很像、看起來都是幫忙轉送，這篇用白話把它們分清楚，再看 Nginx、CDN 這些常見例子。</span
                 >
                 <span class="tags num">Proxy · Reverse Proxy</span>
+              </span>
+              <span class="meta">
+                <span class="source">
+                  <svg width="17" height="16" fill="currentColor" aria-hidden="true"><use href="#i-hackmd" /></svg>
+                  HackMD
+                </span>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+
+        <ul class="list panel-more">
+          <li>
+            <a
+              class="row"
+              href="https://hackmd.io/@junenaga/BkTxeS8b7x"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="idx num">04</span>
+              <span class="body">
+                <span class="name">輸入網址之後，DNS 和憑證在做什麼？</span>
+                <span class="desc"
+                  >架網站時會碰到 DNS、CNAME、憑證，不同名詞容易混在一起。這篇整理了它們各自負責什麼，再實際架一次 HTTPS 來驗證。</span
+                >
+                <span class="tags num">DNS · CNAME · SSL</span>
               </span>
               <span class="meta">
                 <span class="source">

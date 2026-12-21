@@ -145,7 +145,7 @@ a {
   line-height: 1.3;
 }
 
-/* 專案分頁：用 radio 切換，不需要 JavaScript */
+/* 專案與筆記分頁：用 radio 切換，不需要 JavaScript */
 /* 標題右側：頁碼 */
 .pager {
   display: flex;
@@ -167,20 +167,20 @@ a {
   color: var(--color-fg);
 }
 
-#tab-main:checked ~ .section-head label[for='tab-main'],
-#tab-more:checked ~ .section-head label[for='tab-more'] {
+.tab-first:checked ~ .section-head .label-first,
+.tab-second:checked ~ .section-head .label-second {
   border-color: var(--color-accent);
   color: var(--color-accent);
 }
 
-#tab-main:focus-visible ~ .section-head label[for='tab-main'],
-#tab-more:focus-visible ~ .section-head label[for='tab-more'] {
+.tab-first:focus-visible ~ .section-head .label-first,
+.tab-second:focus-visible ~ .section-head .label-second {
   outline: 2px solid var(--color-accent);
   outline-offset: 2px;
 }
 
-#tab-main:checked ~ .panel-more,
-#tab-more:checked ~ .panel-main {
+.tab-first:checked ~ .panel-more,
+.tab-second:checked ~ .panel-main {
   display: none;
 }
 
