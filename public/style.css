@@ -361,6 +361,15 @@ a.row:hover .arrow {
   font-size: 13px;
 }
 
+.foot a {
+  display: inline-flex;
+  align-self: center;
+}
+
+.foot a:hover {
+  color: var(--color-accent);
+}
+
 @media (max-width: 640px) {
   .page {
     padding: var(--space-md) var(--space-sm);
