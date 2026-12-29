@@ -25,8 +25,11 @@
       </div>
 
       <footer class="foot">
-        <span class="num">© 2026 Junenaga</span>
+        <span class="num">© <span id="year">2026</span> Junenaga</span>
       </footer>
     </main>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>
