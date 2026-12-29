@@ -7,13 +7,11 @@
   --color-line: #e5e5e5;
   --color-line-strong: #bdbdbd;
   --color-accent: #d4391c;
-  --color-accent-fg: #ffffff;
 
   --space-xs: 8px;
   --space-sm: 16px;
   --space-md: 32px;
   --space-lg: 64px;
-  --space-xl: 120px;
 
   --font-sans: 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', 'Helvetica Neue', Arial,
     sans-serif;
@@ -34,7 +32,6 @@
     --color-line: #2a2a2a;
     --color-line-strong: #4a4a4a;
     --color-accent: #ff5a3c;
-    --color-accent-fg: #0a0a0a;
   }
 }
 
@@ -371,11 +368,6 @@ a.row:hover .arrow {
 
 .extra a:hover {
   color: var(--color-accent);
-}
-
-/* 尚未上線的專案：整體淡化，不可點 */
-.row.soon {
-  opacity: 0.55;
 }
 
 /* 頁尾 */
