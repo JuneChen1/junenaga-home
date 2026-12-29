@@ -194,9 +194,22 @@ a {
   outline-offset: 2px;
 }
 
+/* 兩頁疊在同一格，高度固定為較高的那一頁，換頁時下方內容不會跳動 */
+.projects,
+.notes {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.panel-main,
+.panel-more {
+  grid-area: 2 / 1;
+  align-self: start;
+}
+
 .tab-first:checked ~ .panel-more,
 .tab-second:checked ~ .panel-main {
-  display: none;
+  visibility: hidden;
 }
 
 .notes {
