@@ -420,6 +420,15 @@ a.row:hover .arrow {
     padding: 0 0 24px;
   }
 
+  /* 整列本身就連到 GitHub 時，手機版不重複顯示下方連結 */
+  .has-repeat .row {
+    padding-bottom: 24px;
+  }
+
+  .has-repeat .extra {
+    display: none;
+  }
+
   .name {
     font-size: 20px;
   }
